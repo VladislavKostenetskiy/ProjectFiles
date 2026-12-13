@@ -104,7 +104,7 @@ order by month;
 ```sql
 select p.product_category_name_english as category,
        sum(i.price) as revenue,
-	   round(sum(i.price)*100.0/(select sum(i.price) from order_items_clean i join orders_clean o using(order_id) where o.order_status='delivered') ,2) as  revenue_share
+	   round(sum(i.price)*100.0/(select sum(i.price) from order_items_clean i join orders_clean o using(order_id) where o.order_status='delivered') ,2) as revenue_share
 
 from orders_clean o
 join order_items_clean i using(order_id)
