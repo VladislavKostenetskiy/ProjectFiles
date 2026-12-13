@@ -37,7 +37,7 @@ order by month;
 
 **Результат:**
 
-<img width="203" height="617" alt="image" src="https://github.com/user-attachments/assets/6972c7f8-291b-4781-bed5-de0c6e9d2e21" />
+<img width="203" height="417" alt="image" src="https://github.com/user-attachments/assets/6972c7f8-291b-4781-bed5-de0c6e9d2e21" />
 
 
 **Вывод:** Выручка по месяцам. В 2017 году выручка быстро росла: с 112 тыс. реалов в январе до 988 тыс. в ноябре, почти в 9 раз. 
