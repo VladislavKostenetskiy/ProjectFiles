@@ -37,11 +37,6 @@ order by month;
 
 **Результат:**
 
-| month      | revenue   |
-|------------|-----------|
-| 2017-01-01 | 138488.04 |
-| 2017-02-01 | 291908.01 |
-
 <img width="203" height="617" alt="image" src="https://github.com/user-attachments/assets/6972c7f8-291b-4781-bed5-de0c6e9d2e21" />
 
 
