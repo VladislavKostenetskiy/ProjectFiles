@@ -37,7 +37,7 @@ order by month;
 
 **Результат:**
 
-<img width="203" height="517" alt="image" src="https://github.com/user-attachments/assets/6972c7f8-291b-4781-bed5-de0c6e9d2e21" />
+<img width="203" height="617" alt="image" src="https://github.com/user-attachments/assets/6972c7f8-291b-4781-bed5-de0c6e9d2e21" />
 
 
 **Вывод:** Выручка по месяцам. В 2017 году выручка быстро росла: с 112 тыс. реалов в январе до 988 тыс. в ноябре, почти в 9 раз. 
@@ -73,3 +73,51 @@ order by month;
 2016 год неполный, поэтому в сравнении не учитывался. Месяц определялся по дате покупки.
 
 Динамика выручки в целом повторяет динамику числа заказов, значит, выручка росла в основном за счёт количества заказов.
+
+
+### 3. Какова средняя сумма товаров в заказе и как она меняется по месяцам? 
+
+```sql
+select 
+      date_trunc('month',o.order_purchase_timestamp)::date as month,
+	  round(sum(i.price)/count(DISTINCT o.order_id),2) AS avg_order_value
+from orders_clean o
+join order_items_clean i using(order_id)
+where o.order_status='delivered'
+group by month
+order by month;
+```
+**Результат:**
+<img width="254" height="628" alt="image" src="https://github.com/user-attachments/assets/80bbade5-d059-45a5-8343-d5e12ff60684" />
+
+
+**Вывод:** Средняя сумма заказа по месяцам. С января 2017 по август 2018 средняя сумма товаров в заказе держалась в диапазоне 124-149
+без явного роста или спада. Максимум был в январе 2017 (149 $), минимум в июле 2017 (124 $). 
+За январь-август средняя сумма составила около 136 $ в 2017 году и около 137 $ в 2018, то есть почти не изменилась.
+Выручка за эти же периоды выросла примерно в 2,4 раза, значит, рост обеспечило увеличение числа заказов, а не суммы одного заказа. 
+В ноябре 2017, в месяц максимальной выручки, средняя сумма заказа (136 $) была ниже, чем в октябре (145 $). 
+Выручка выросла за счёт количества заказов. 2016 год неполный и не учитывался.
+
+### 4. Какие 10 категорий принесли больше всего выручки и какова доля каждой?
+
+```sql
+select p.product_category_name_english as category,
+       sum(i.price) as revenue,
+	   round(sum(i.price)*100.0/(select sum(i.price) from order_items_clean i join orders_clean o using(order_id) where o.order_status='delivered') ,2) as  revenue_share
+
+from orders_clean o
+join order_items_clean i using(order_id)
+join products_clean p using(product_id)
+where o.order_status='delivered'
+group by 1
+order by 2 DESC
+limit 10;
+```
+**Результат:**
+<img width="389" height="299" alt="image" src="https://github.com/user-attachments/assets/2737412a-58de-41a8-8cce-399f751ffe51" />
+
+
+**Вывод:** Категории по выручке. Больше всего выручки принесли категории health_beauty (красота и здоровье), watches_gifts (часы и подарки)
+и bed_bath_table (товары для спальни, ванной и стола): 1,23, 1,17 и 1,02 млн реалов соответственно. Вместе они дают около 26% всей выручки,
+а топ-10 категорий - около 62%. Лидер занимает лишь 9,3%, значит, продажи не зависят от одной категории и распределены между несколькими
+направлениями. Учитывались только доставленные заказы, стоимость доставки не включена.
