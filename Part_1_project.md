@@ -16,12 +16,14 @@
 ### 1. Как менялась выручка по месяцам?
 
 ```sql
-SELECT DATE_TRUNC('month', o.order_purchase_timestamp) AS month,
-       ROUND(SUM(p.payment_value), 2) AS revenue
-FROM orders o
-JOIN order_payments p USING (order_id)
-GROUP BY 1
-ORDER BY 1;
+select
+      date_trunc('month',o.order_purchase_timestamp)::date as month,
+	  sum(i.price) as revenue
+from orders_clean o
+join order_items_clean i using(order_id)
+where o.order_status='delivered'
+group by month
+order by month;
 ```
 
 **Результат:**
