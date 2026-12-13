@@ -88,6 +88,7 @@ group by month
 order by month;
 ```
 **Результат:**
+
 <img width="254" height="628" alt="image" src="https://github.com/user-attachments/assets/80bbade5-d059-45a5-8343-d5e12ff60684" />
 
 
@@ -114,6 +115,7 @@ order by 2 DESC
 limit 10;
 ```
 **Результат:**
+
 <img width="389" height="299" alt="image" src="https://github.com/user-attachments/assets/2737412a-58de-41a8-8cce-399f751ffe51" />
 
 
