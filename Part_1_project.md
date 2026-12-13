@@ -62,6 +62,7 @@ group by month
 order by month;
 ```
 **Результат:**
+
 <img width="190" height="619" alt="image" src="https://github.com/user-attachments/assets/d87c00ce-b587-4257-982a-7f0515bd89a0" />
 
 
