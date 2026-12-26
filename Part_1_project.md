@@ -94,7 +94,7 @@ group by month
 order by month;
 ```
 **Результат:**
-<img width="2580" height="1355" alt="my_graph_2" src="https://github.com/user-attachments/assets/19e460f4-a615-451f-a86e-24981a66c642" />
+<img width="800" alt="my_graph_2" src="https://github.com/user-attachments/assets/19e460f4-a615-451f-a86e-24981a66c642" />
 
 <img width="190" height="619" alt="image" src="https://github.com/user-attachments/assets/d87c00ce-b587-4257-982a-7f0515bd89a0" />
 
