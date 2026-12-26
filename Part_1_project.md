@@ -123,6 +123,9 @@ order by month;
 ```
 **Результат:**
 
+<img width="2553" height="1356" alt="my_graph_3" src="https://github.com/user-attachments/assets/b3ead349-163d-42ae-8d11-3f209c316a73" />
+
+
 <img width="254" height="628" alt="image" src="https://github.com/user-attachments/assets/80bbade5-d059-45a5-8343-d5e12ff60684" />
 
 
