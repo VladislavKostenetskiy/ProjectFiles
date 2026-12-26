@@ -66,7 +66,7 @@ order by month;
 
 **Результат:**
 
-<img width="400" alt="my_graph_1 itog" src="https://github.com/user-attachments/assets/967c4e40-2eb7-4458-82eb-7a078338ff65" />
+<img width="800" alt="my_graph_1 itog" src="https://github.com/user-attachments/assets/967c4e40-2eb7-4458-82eb-7a078338ff65" />
 
 
 
