@@ -126,8 +126,6 @@ order by month;
 <img width="800" alt="my_graph_3" src="https://github.com/user-attachments/assets/b3ead349-163d-42ae-8d11-3f209c316a73" />
 
 
-<img width="254" height="628" alt="image" src="https://github.com/user-attachments/assets/80bbade5-d059-45a5-8343-d5e12ff60684" />
-
 
 **Вывод:** Средняя сумма заказа по месяцам. С января 2017 по август 2018 средняя сумма товаров в заказе держалась в диапазоне 124-149
 без явного роста или спада. Максимум был в январе 2017 (149 $), минимум в июле 2017 (124 $). 
@@ -155,7 +153,8 @@ limit 10;
 ```
 **Результат:**
 
-<img width="389" height="299" alt="image" src="https://github.com/user-attachments/assets/2737412a-58de-41a8-8cce-399f751ffe51" />
+<img width="800" alt="my_graph_4 itog" src="https://github.com/user-attachments/assets/72171290-dd53-4d8b-9456-b7d011b2c659" />
+
 
 
 **Вывод:** Категории по выручке. Больше всего выручки принесли категории health_beauty (красота и здоровье), watches_gifts (часы и подарки)
