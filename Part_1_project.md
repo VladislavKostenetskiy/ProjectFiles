@@ -174,4 +174,4 @@ select count(DISTINCT customer_id) from orders_clean;
 ```
 <img width="113" height="83" alt="image" src="https://github.com/user-attachments/assets/4b6ed25e-fd89-47fa-a67e-8f9d044a8444" />
 
-**Вывод:** Всего уникальных клиентов 99 441
+**Вывод:** Всего уникальных клиентов 99 441 и заказов тоже 99 441 . Это говорит о том, что абсолютно все клиенты новые и совершили ровно один заказ.
